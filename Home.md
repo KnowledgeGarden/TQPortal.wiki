@@ -10,7 +10,7 @@ Core includes a variety of features, the binding feature called **Environment** 
 ## APPS
 The system is being crafted with a variety of applications, each an experiment, only a few implemented as this is being written. Of note is the blog.js Blog platform.
 
-Each application is responsible for adding its routing function to the Express system application, and to tend its models and views. This system uses Handlebars for templates, and each app expects to have its <view>.handlebars in the /views directory.
+Each application is responsible for adding its routing function to the Express system application, and to tend its models and views. This system uses Handlebars for templates, and each app expects to have its _viewname_.handlebars in the /views directory.
 
 
 
