@@ -6,10 +6,12 @@ Overall, the platform is intended to be a framework which supports _plug-in appl
 Core includes a variety of features, the binding feature called **Environment** (environment.js). The environment boots all necessary databases, which include:
 * MongoDB for managing user authentications
 * TopicMap, an instance of [TQTopicMap](https://github.com/KnowledgeGarden/TQTopicMap), our node.js-based topic map.
+
 ## APPS
 The system is being crafted with a variety of applications, each an experiment, only a few implemented as this is being written. Of note is the blog.js Blog platform.
 
 Each application is responsible for adding its routing function to the Express system application, and to tend its models and views. This system uses Handlebars for templates, and each app expects to have its <view>.handlebars in the /views directory.
+
 
 
 
