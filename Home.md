@@ -1,4 +1,5 @@
-# TQPortal  (TopicQuests Portal Prototype)
+# TQPortal  
+## TopicQuests Portal Prototype Background
 In various pages here, I will describe the architecture, installation, and use of this platform.
 
 Overall, the platform is intended to be a framework which supports _plug-in applications_. Its layout is broken into core and apps.
