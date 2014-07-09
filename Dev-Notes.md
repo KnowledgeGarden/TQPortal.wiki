@@ -1,5 +1,10 @@
 A kind of log of activities.
 
+### 20140709<br/>
+Dropped in a shell for Conversation App; this will be a structured conversation app, similar to the blog, except that each conversation can be a tree-structured collection of blog-like posts, each taking a different node type, such as Question, Answer, and so forth.
+
+Added the **isPortalPrivate** boolean to each app's signature. This is defined in the **config.json** file. Now, it is possible to boot an entirely private instance of the portal.
+
 ### 20140708<br/>
 Prior to today, an earlier version of this platform was uploaded to this repo. It was essentially a _textbook_ server system, based on the usual Express layouts. But, what is really desired is a _plug-in application framework_ such that there would be two sections to the system:
 * a Core portion of the platform which takes care of user management, and provides common support features.
