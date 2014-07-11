@@ -1,5 +1,22 @@
 A kind of log of activities.
 
+### 20140711<br/>
+In addition to the ability to make a portal private, you can now use the invitationOnly configuration property. When true, the SignUp page will show a message which says your email must be on an invitation list. The Admin function to add emails to that list now works. To get to it, you must be authenticated with Administrative credentials. The system provides a default administrator; log in with that and then perform the following:
+* List Users
+* Type the email of a selected user into the text field at the top.
+* Click Select, which opens a new view for editing the credentials of the chosen user.
+* To make that user into an Admin: add the word ",AdminCreds" as shown in the view, to the user's credentials. Note the leading comma. This is a comma-separated list. No spaces necessary.
+* Click Submit.
+
+That user will now have administrative capabilities.
+To add a user to the invitation list, 
+* Visit the Admin page
+* Click Invite User
+* Type in the user's email
+* Click Submit
+
+When that user visits SignUp and signs up, that email will be removed from the invitation list.
+
 ### 20140709<br/>
 Dropped in a shell for Conversation App; this will be a structured conversation app, similar to the blog, except that each conversation can be a tree-structured collection of blog-like posts, each taking a different node type, such as Question, Answer, and so forth.
 
@@ -21,4 +38,3 @@ The entire original codebase was replaced with this plugin framework. Today, for
 * Tag, which allows to list and to view tags created during blogging
 * User, which lists and displays members (users) who have signed up.  There be bugs in that view.
 * Wiki, which simply displays an empty home page. Lots to do there.
-
