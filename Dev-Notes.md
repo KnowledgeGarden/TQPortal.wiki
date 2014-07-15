@@ -1,5 +1,16 @@
 A kind of log of activities.
 
+### 20140715<br/>
+Today's commit is a version upgrade to 0.1.0. This is because the platform can now create and maintain blog posts and wiki topics, including tags, and handle pivots among documents, tags, and users.  That's its first real milestone.  Up next, we need to work on:
+* Adding Edit capabilities to documents, editable only by the creator or Admin
+* Adding rich text editing
+* Adding file upload to support images in documents
+
+Applications started but not completed include:
+* Conversation -- structured conversations (tree structure)
+* Bookmark -- social bookmarks as documents that can be linked to or used in conversations
+* Issue -- a landing page for an _issue-based game-like environmen_t
+
 ### 20140711<br/>
 In addition to the ability to make a portal private, you can now use the invitationOnly configuration property. When true, the SignUp page will show a message which says your email must be on an invitation list. The Admin function to add emails to that list now works. To get to it, you must be authenticated with Administrative credentials. The system provides a default administrator; log in with that and then perform the following:
 * List Users
