@@ -1,5 +1,8 @@
 A kind of log of activities.
 
+### 20140717<br/>
+Today's commit is a version upgrade to 0.2.0. The platform now has full text search, and ability to tailor the menu bar to whether user is authenticated or admin. More importantly, this is the first version where the apps install themselves in the menubar. Over time, the apps will get more control of what is put in the main.handlebars template. The goal in that matter is that apps install themselves fully; no need to anticipate in hard code.
+
 ### 20140715<br/>
 Today's commit is a version upgrade to 0.1.0. This is because the platform can now create and maintain blog posts and wiki topics, including tags, and handle pivots among documents, tags, and users.  That's its first real milestone.  Up next, we need to work on:
 * Adding Edit capabilities to documents, editable only by the creator or Admin
