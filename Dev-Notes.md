@@ -1,5 +1,12 @@
 A kind of log of activities.
 
+### 20140718<br/>
+The platform has now been installed online, live, for modest testing. That illuminated a very few bugs, which are fixed in today's commit. The platform is now ready for its next version change, anticipating these changes:
+* Ability to validate a user's **handle** before signing up. A handle must be unique to the database since it is also an identifier for a topic in the topic map for that user. Each user who signs up gets a topic since all objects created by that user will have pivots between that user and those objects.
+* Rich text editing: right now, the text area used to display topics do not handle rich text. That's to be changed.
+* Ability to edit the documents you create. In this platform, only an owner and an Admin have that capability. Eventually, we will create a sophisticated ACL infrastructure for allowing groups to edit documents.
+*Beginnings of the Conversation Application
+
 ### 20140717<br/>
 Today's commit is a version upgrade to 0.2.0. The platform now has full text search, and ability to tailor the menu bar to whether user is authenticated or admin. More importantly, this is the first version where the apps install themselves in the menubar. Over time, the apps will get more control of what is put in the main.handlebars template. The goal in that matter is that apps install themselves fully; no need to anticipate in hard code.
 
