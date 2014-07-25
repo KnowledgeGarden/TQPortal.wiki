@@ -1,5 +1,15 @@
 A kind of log of activities.
 
+### 20140725<br/>
+The platform now adds these features:
+* A theme (which can be swapped to others)
+* Rich text editing
+* Ability for authenticated owners of documents to edit them, including the User description
+* Blog, Wiki, and User are now modelled as AIRs (addressable information resources)
+The platform is now ready to take to the next level with:
+* Social Bookmarking
+* Structured Conversations
+
 ### 20140718<br/>
 The platform has now been installed online, live, for modest testing. That illuminated a very few bugs, which are fixed in today's commit. The platform is now ready for its next version change, anticipating these changes:
 * Ability to validate a user's **handle** before signing up. A handle must be unique to the database since it is also an identifier for a topic in the topic map for that user. Each user who signs up gets a topic since all objects created by that user will have pivots between that user and those objects.
