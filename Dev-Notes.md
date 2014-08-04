@@ -1,5 +1,13 @@
 A kind of log of activities.
 
+### 20140804<br/>
+The platform now does structured conversations. While they leave a lot of room for UX improvement, the code, at the moment, is really to debug the complexities of context. These capabilities exist, and they make tracking a node's conversational context (which conversation am I in?) complex:
+* Ability to transclude any node into a conversation as a child node of some chosen conversation node
+* Ability to treat a transcluded node as a conversation node and use it as a parent node for further conversation
+* Ability to start a conversation on any node in the system, which includes blogs, wikis and eventually bookmarks
+
+The system is up to Version 0.4 now. Next version will add social bookmarking and begin to explore the Issue-based game system.
+
 ### 20140725<br/>
 The platform now adds these features:
 * A theme (which can be swapped to others)
