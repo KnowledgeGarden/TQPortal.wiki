@@ -1,5 +1,12 @@
 A kind of log of activities.
 
+### 20140813<br/>
+Version 0.5.0 now does social bookmarking. A webpage is encountered, a tiny bookmarklet of this form:<br/>
+javascript:location.href='http://localhost:3000/bookmark/new?url='+ encodeURIComponent(location.href)+'&title='+ encodeURIComponent(document.title)</br>
+where "localhost:3000" is substituted by the actual server URL, is clicked. That opens a form (for an authenticated user) which will present the web page's URL and page title (which can be edited), and also presents a space where a conversation node will be created. That includes _subject_ and _body_ areas, plus a field to input comma-delimited tags. Thus, a topic is created for the URL; if that URL already has a topic, it is used again. Then, a conversation Position (answer) node is created which contains the annotation as captured during the bookmark session.  Any given web page can accumulate many such annotations, each the basis for a conversation, each able to be transcluded into any conversation as _evidence_ to support that conversation.
+
+Further work is now aimed at refining what is now working. For example, the code is going to migrate to a _View First_ approach; tables are painted that way; going forward, all topics will be painted that way as well.
+
 ### 20140804<br/>
 The platform now does structured conversations. While they leave a lot of room for UX improvement, the code, at the moment, is really to debug the complexities of context. These capabilities exist, and they make tracking a node's conversational context (which conversation am I in?) complex:
 * Ability to transclude any node into a conversation as a child node of some chosen conversation node
