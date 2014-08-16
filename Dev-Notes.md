@@ -1,5 +1,16 @@
 A kind of log of activities.
 
+### 20140816<br/>
+Version 0.6.0; upgraded to ViewFirst for all present apps:
+* Blog
+* Bookmark
+* Conversation
+* Tag
+* User
+* Wiki
+This means that we don't use the rich text editor to display rich text once created. BookmarkForm.handlebars now uses an iframe to display the page being bookmarked.<br/>
+Next version will include persisting recent events, and a more elegant way to start a conversation on any topic: presently it just allows to start a conversation map node. That will change to allow making a statement (!) or asking a question (?).
+
 ### 20140813<br/>
 Version 0.5.0 now does social bookmarking. A webpage is encountered, a tiny bookmarklet of this form:<br/><br/>
 javascript:location.href='http://localhost:3000/bookmark/new?url='+ encodeURIComponent(location.href)+'&title='+ encodeURIComponent(document.title)<br/><br/>
