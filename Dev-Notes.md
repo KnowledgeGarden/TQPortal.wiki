@@ -8,6 +8,7 @@ Version 0.6.0; upgraded to ViewFirst for all present apps:
 * Tag
 * User
 * Wiki
+
 This means that we don't use the rich text editor to display rich text once created. BookmarkForm.handlebars now uses an iframe to display the page being bookmarked.<br/>
 Next version will include persisting recent events, and a more elegant way to start a conversation on any topic: presently it just allows to start a conversation map node. That will change to allow making a statement (!) or asking a question (?).
 
