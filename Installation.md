@@ -1,3 +1,8 @@
+## Prerequisites
+An instance of ElasticSearch (1.2+) and an instance of MongoDB running. They can either be localhost or installed elsewhere.  If they are installed elsewhere, then some configuration changes will be necessary as described below.
+
+## Installation
+
 Installation of TQPortal entails extra steps since the TQTopicMap code is not in an npm repository. Thanks to a knowledgable friend, this sequence seems to work (I validated it on a Win7 box):
 
 In some directory, perform these tasks.<br/>
