@@ -3,6 +3,7 @@ A kind of log of activities.
 Not really a version upgrade, just a mild upgrade and massive bug fixes. Added features include:
 * Ability for an Admin to write a red message across the landing page at the top; typically to warn of portal maintenance, etc.
 * Ability for Admin to persist all the recent ringbuffers before shutting the portal down for maintenance. That way, when the portal is rebooted, all the recent messages on the landing page will be returned.
+* Ability for anyone to directly access the Carrot2 clustering search engine with a new WebResearch app.
 
 ### 20140816<br/>
 Version 0.6.0; upgraded to ViewFirst for all present apps:
