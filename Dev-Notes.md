@@ -1,4 +1,8 @@
 A kind of log of activities.
+
+### 20140820<br/>
+Now version 0.8.0; added table paging for all index pages. Added Admin capability to remove a user from the user database.
+
 ### 20140819<br/>
 Latebreaking: now Version 0.7.0 since a Tree tab was added to views to paint conversations associated with any node.
 
