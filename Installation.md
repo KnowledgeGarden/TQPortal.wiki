@@ -15,7 +15,7 @@ Now, the last line will fetch TQTopicMap from its GitHub repo and install it in 
 
 We are not yet finished.
 
-That's because the installation will now say <base>/node_modules/TQTopicMap -- that new directory must be renamed to lower case: <base>/node_modules/tqtopicmap<br/>.
+That's because the installation will now say <base>/node_modules/TQTopicMap -- that new directory must be renamed to **lower case**: <base>/node_modules/tqtopicmap<br/>.
 
 We are almost done. Now, the file <base>/node_modules/tqtopicmap/config/logger.json must be modified as follows:
 * from: "filename": "../logs/development.log",
@@ -27,4 +27,10 @@ At that point, all configuration is complete based on these two assumptions:
 
 If either of those is different, then these files are important for modification:
 * ElasticSearch: <base>/node_modules/tqtopicmap/config/config.json
-* Mongo: <base>/core/environment.js  at the line "MongoClient.connect"  (note: will soon move the mongo connection string to a config.js setting
+* Mongo: <base>config/config.json has a mongo string to tweak.
+
+### One more item!
+
+<base>/node_modules/tqtopicmap/config/config.json <br/>
+has a default admin and default admin password:<br/>
+**Be sure to change those values to something to suit your needs**.
