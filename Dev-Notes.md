@@ -1,5 +1,14 @@
 A kind of log of activities.
 
+### 20140821<br/>
+Now version 0.9.0: Huge upgrade for error handling:
+* Now using 500.handlebars for reporting errors. Mostly used in Admin signup, where we do sanity checks on the signup form. An error there now redirects to /error/<somemessage>, where <somemessage> is very terse, e.g. "MissingPassword" -- note, we could later add password strength testing, etc.
+
+Started a TopicMap application shell. 
+Started a Calendar application shell -- it's far from functional.
+
+Added geo location to Signup, and ability to add those to the user's database entry. Those will eventually be used to put pins on a map which will exist on the User app landing page to show where users live.
+
 ### 20140820<br/>
 Late breaking: added two new applications: one that displays sunlight anywhere over the planet, and one that displays OpenStreetMap in an application that allows programmable layers to be added.
 
