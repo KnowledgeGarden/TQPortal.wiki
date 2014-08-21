@@ -1,6 +1,8 @@
 A kind of log of activities.
 
 ### 20140820<br/>
+Late breaking: added two new applications: one that displays sunlight anywhere over the planet, and one that displays OpenStreetMap in an application that allows programmable layers to be added.
+
 Now version 0.8.0; added table paging for all index pages. Added Admin capability to remove a user from the user database.
 
 ### 20140819<br/>
