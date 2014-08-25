@@ -1,5 +1,11 @@
 A kind of log of activities.
 
+### 20140824<br/>
+Now version 0.10.0: 
+* Added Profile app for user control of some settings.
+* Added geo-location to user data, including signup.handlebars
+* Corrected and improved ability to update any node. When a node is updated, if its label/subject line is changed, that can have consequences on any node which references that node by way of relations, pivots or immediate parent or child tree structures. The TopicMap now correctly updates all of those references.
+
 ### 20140821<br/>
 Now version 0.9.0: Huge upgrade for error handling:
 * Now using 500.handlebars for reporting errors. Mostly used in Admin signup, where we do sanity checks on the signup form. An error there now redirects to /error/<somemessage>, where <somemessage> is very terse, e.g. "MissingPassword" -- note, we could later add password strength testing, etc.
