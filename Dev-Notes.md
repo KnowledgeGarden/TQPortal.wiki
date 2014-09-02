@@ -6,6 +6,7 @@ Now Version 0.11.1
 ** Dashboard is default view<br/>
 ** Conversation is a selectable view on nearly every kind of node (except tags and user) which provides a column navigation (Miller Column) that treats the node as a conversation. Any _child_ nodes will be viewable directly.
 * Added ability to edit bookmark nodes
+* Added ability to transclude a node into a conversation _as evidence_.
 * Improved use of Bootstrap CSS
 * Started evolving the game platform
 
