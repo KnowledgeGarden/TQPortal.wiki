@@ -3,7 +3,7 @@ A kind of log of activities.
 ### 20140901<br/>
 Now Version 0.11.1
 * Installed viewspec:<br/>
-** Dashboard is default view
+** Dashboard is default view<br/>
 ** Conversation is a selectable view on nearly every kind of node (except tags and user) which provides a column navigation (Miller Column) that treats the node as a conversation. Any _child_ nodes will be viewable directly.
 * Added ability to edit bookmark nodes
 * Improved use of Bootstrap CSS
