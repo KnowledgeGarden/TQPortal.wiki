@@ -1,5 +1,14 @@
 A kind of log of activities.
 
+### 20140902<br/>
+Several changes:
+* Added two new kinds of logging, and modified /config/logger.json to add them:<br/>
+**Monitor -- for logging any queries to the portal which are not trapped by any routers<br/>
+**API -- for logging API queries for a soon-to-be developed REST API<br/>
+* Started the shell for a REST API, which doesn't show on the menu, but will be made available for REST calls to the portal
+* Added /core/logplatform.js to create the loggers and move that out of Environment
+* Moved MongoDB user configuration out of Environment into UserDatabase
+
 ### 20140901<br/>
 Now Version 0.11.1
 * Installed viewspec:<br/>
