@@ -39,6 +39,7 @@ has a default admin and default admin password:<br/>
 In a terminal window:
 
 `cd TQPortal`
+
 `node server.js`
 
 Then, in a browser, go to http://localhost:3000
