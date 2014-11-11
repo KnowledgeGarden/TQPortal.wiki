@@ -1,4 +1,4 @@
-The file **config.json** looks like this (at present):
+The file **config.json** (TQPortal/config/config.json) looks like this (at present):
 
 `{`<br/>
 	`"server":"localhost",`<br/>
