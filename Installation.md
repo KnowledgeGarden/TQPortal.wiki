@@ -34,3 +34,9 @@ If either of those is different, then these files are important for modification
 <base>/node_modules/tqtopicmap/config/config.json <br/>
 has a default admin and default admin password:<br/>
 **Be sure to change those values to something to suit your needs**.
+
+## Running TQPortal
+In a terminal window:
+`cd TQPortal`
+`node server.js`
+Then, in a browser, go to http://localhost:3000
