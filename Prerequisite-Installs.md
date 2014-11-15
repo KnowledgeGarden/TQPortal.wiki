@@ -37,3 +37,37 @@ The node web page provides a simple startup script for node: example.js. In some
     Server running at http://127.0.0.1:1337/ 
 
 This starts Node running. Control-C will terminate the Node process.
+
+# MongoDB
+
+Two relevant web pages are:
+[docs.mongodb.org/manual/tutorial/getting-started/](http://docs.mongodb.org/manual/tutorial/getting-started/)  
+
+[docs.mongodb.org/manual/tutorial/install-mongodb-on-os-x/](http://docs.mongodb.org/manual/tutorial/install-mongodb-on-os-x/)
+
+I chose to use `brew` to install MongoDB.
+
+    $ brew update
+    $ brew install mongodb
+    $ which mongod
+    /usr/local/bin/mongod
+
+MongoDB needs a data directory, by default located at /data.
+
+    $ cd /
+    $ sudo mkdir data
+    $ sudo chmod u=rwx,g=rwx data
+    $ cd data
+    $ mkdir db
+    $ ls -l
+    total 0
+    drwxr-xr-x  2 szpak  wheel  68 11 Nov 15:33 db
+
+To run MongoDB:
+
+    $mongod
+    mongod --help for help and startup options
+    ....
+    2014-11-11T15:36:10.789-0400 [initandlisten] waiting for connections on port 27017
+
+
