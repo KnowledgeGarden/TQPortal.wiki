@@ -97,6 +97,7 @@ To start TQPortal:
 * start Elastic Search
 * cd to the top level of your TQPortal directory, and start Node:
 
+
     cd TQPortal
     node server.js
 
