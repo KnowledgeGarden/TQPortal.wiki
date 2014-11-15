@@ -95,7 +95,9 @@ In iTerm, open one tab each for Node, MongoDB, and Elastic Search.
 To start TQPortal:
 * start MongoDB
 * start Elastic Search
-* cd to the top level of your TQPortal directory, and start Node:
+* cd to the top level of your TQPortal directory, and start Node
+
+To start Node:
 
     $ cd TQPortal
     $ node server.js
