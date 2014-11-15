@@ -71,4 +71,26 @@ To run MongoDB:
     ....
     2014-11-11T15:36:10.789-0400 [initandlisten] waiting for connections on port 27017
 
+# Elastic Search
+
+Go to [www.elasticsearch.org/overview/elkdownloads/](http://www.elasticsearch.org/overview/elkdownloads/).
+
+Right-click [download.elasticsearch.org/elasticsearch/elasticsearch/elasticsearch-1.4.0.zip](https://download.elasticsearch.org/elasticsearch/elasticsearch/elasticsearch-1.4.0.zip) to Save As into some directory.
+
+Double-click the zip file to expand it into a folder with Elastic Search.
+
+In Terminal,
+
+    $ cd elasticsearch-1.4.0
+    $ bin/elasticsearch
+    ....
+    [2014-11-11 15:49:44,697][INFO ][gateway                  ] [Myron MacLain] recovered [0] indices into cluster_state
+
+Elastic Search is now running.
+
+# Tips
+
+In iTerm, open one tab each for Node, MongoDB, and Elastic Search.
+
+
 
