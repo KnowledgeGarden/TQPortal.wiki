@@ -66,7 +66,7 @@ MongoDB needs a data directory, by default located at /data.
 
 To run MongoDB:
 
-    $mongod
+    $ mongod
     mongod --help for help and startup options
     ....
     2014-11-11T15:36:10.789-0400 [initandlisten] waiting for connections on port 27017
