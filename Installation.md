@@ -1,5 +1,5 @@
 ## Prerequisites
-An instance of ElasticSearch (1.2+) and an instance of MongoDB running. They can either be localhost or installed elsewhere.  If they are installed elsewhere, then some configuration changes will be necessary as described below.
+An instance of ElasticSearch (1.2+) and an instance of MongoDB running. They can either be localhost or installed elsewhere.  If they are installed elsewhere, then some configuration changes will be necessary as described below. See [Prerequisite Installs](prerequisite-installs).
 
 ## Installation
 
