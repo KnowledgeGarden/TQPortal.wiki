@@ -3,13 +3,14 @@ An instance of ElasticSearch (1.2+) and an instance of MongoDB running. They can
 
 ## Installation
 
-Installation of TQPortal entails extra steps since the TQTopicMap code is not in an npm repository. Thanks to a knowledgable friend, this sequence seems to work (I validated it on a Win7 box):
+Installation of TQPortal entails extra steps since the TQTopicMap code is not in an npm repository. Thanks to a knowledgable friend, this sequence seems to work (I validated it on a Win7 box; also works on MacOS):
 
-In some directory, perform these tasks.<br/>
-git clone https://github.com/KnowledgeGarden/TQPortal.git<br/>
-cd TQPortal/<br/>
-npm update<br/>
-npm i KnowledgeGarden/TQTopicMap<br/>
+In some directory, perform these tasks.
+
+    git clone https://github.com/KnowledgeGarden/TQPortal.git<br/>
+    cd TQPortal/<br/>
+    npm update<br/>
+    npm i KnowledgeGarden/TQTopicMap<br/>
 
 Now, the last line will fetch TQTopicMap from its GitHub repo and install it in TQPortal/node_modules.
 
