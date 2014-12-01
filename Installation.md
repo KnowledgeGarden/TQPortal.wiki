@@ -43,3 +43,12 @@ In a terminal window, go to the top level of your TQPortal repository, and tell 
     node server.js
 
 Then, in a browser, go to http://localhost:3000
+
+## Adding Content
+TQPortal provides a _default administrator_. The purpose of _default administrator_ is purely that of _bootstrapping_ new users to also be administrators. _Default administrator_ **should not be used to create content**. That is because, while each user has a topic in the topic map, default user does not. An appropriate sequence for setting up a TQPortal installation is this:
+1. Boot the system
+2. Sign Up as an owner of the system
+3. Log In as default user
+4. Use Admin function (list users) to add AdminCred to owner's user data
+5. Log Out as default user
+6. Log In as owner, now an Administrator of the site
