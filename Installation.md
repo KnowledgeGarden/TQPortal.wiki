@@ -46,9 +46,9 @@ Then, in a browser, go to http://localhost:3000
 
 ## Adding Content
 TQPortal provides a _default administrator_. The purpose of _default administrator_ is purely that of _bootstrapping_ new users to also be administrators. _Default administrator_ **should not be used to create content**. That is because, while each user has a topic in the topic map, default user does not. An appropriate sequence for setting up a TQPortal installation is this:
-1. Boot the system
-2. Sign Up as an owner of the system
-3. Log In as default user
-4. Use Admin function (list users) to add AdminCred to owner's user data
-5. Log Out as default user
-6. Log In as owner, now an Administrator of the site
+1. Boot the system<br/>
+2. Sign Up as an owner of the system<br/>
+3. Log In as default user<br/>
+4. Use Admin function (list users) to add AdminCred to owner's user data<br/>
+5. Log Out as default user<br/>
+6. Log In as owner, now an Administrator of the site<br/>
