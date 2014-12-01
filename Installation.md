@@ -45,7 +45,7 @@ In a terminal window, go to the top level of your TQPortal repository, and tell 
 Then, in a browser, go to http://localhost:3000
 
 ## Adding Content
-TQPortal provides a _default administrator_. The purpose of _default administrator_ is purely that of _bootstrapping_ new users to also be administrators. _Default administrator_ **should not be used to create content**. That is because, while each user has a topic in the topic map, default user does not. An appropriate sequence for setting up a TQPortal installation is this:
+TQPortal provides a _default administrator_. The purpose of _default administrator_ is purely that of _bootstrapping_ new users to also be administrators. _Default administrator_ **should not be used to create content**. That is because, while each user has a topic in the topic map, default user does not. An appropriate sequence for setting up a TQPortal installation is this:<br/><br/>
 1. Boot the system<br/>
 2. Sign Up as an owner of the system<br/>
 3. Log In as default user<br/>
