@@ -5,6 +5,7 @@ Major upgrade, though still not complete.
 * Added DbPedia for doing simple research from DbPedia
 * Fixed GeoMap since their api changed
 * Added basic RPG game features: Issues, Quests, and Guilds -- far from finished
+* Added bootstrap data which adds necessary classes to the core topic map, which means: to get full benefit from this upgrade, the database needs to be cleared to start over.  Since this is a really early build, we do not yet include the ability to upgrade a database (planned feature).  Note: when the topic map is emptied, the user database must be emptied as well (again: no feature yet to facilitate upgrades--that's planned).
 
 ### 20140902<br/>
 Several changes:
