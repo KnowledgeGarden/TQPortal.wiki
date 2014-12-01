@@ -1,4 +1,10 @@
 A kind of log of activities.
+### 20141130<br/>
+Major upgrade, though still not complete.
+* Added KnowledgeWorkbench for creating _Connections_ among nodes
+* Added DbPedia for doing simple research from DbPedia
+* Fixed GeoMap since their api changed
+* Added basic RPG game features: Issues, Quests, and Guilds -- far from finished
 
 ### 20140902<br/>
 Several changes:
