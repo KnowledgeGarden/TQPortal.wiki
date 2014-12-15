@@ -3,7 +3,7 @@ For TQPortal to run, the following three applications must be installed and runn
 * MongoDB
 * Elastic Search
 
-This page describes how to install these three apps. Example code comes from an install on MacOS (Mavericks) - details will vary on other platforms.
+This page describes how to install these three apps. Example code comes from an install on MacOS (Yosemite) - details will vary on other platforms.
 
 # Node
 The Node home page is [nodejs.org](http://nodejs.org).
