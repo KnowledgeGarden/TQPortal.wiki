@@ -10,6 +10,7 @@ In some directory, perform these tasks.
     git clone https://github.com/KnowledgeGarden/TQPortal.git
     cd TQPortal/<br/>
     npm update<br/>
+    cd node_modules<br/>
     npm i KnowledgeGarden/TQTopicMap<br/>
 
 Now, the last line will fetch TQTopicMap from its GitHub repo and install it in TQPortal/node_modules.
@@ -18,7 +19,7 @@ We are not yet finished.
 
 That's because the installation will now say <base>/node_modules/TQTopicMap -- that new directory must be renamed to **lower case**: <base>/node_modules/tqtopicmap<br/>.
 
-We are almost done. Now, the file <base>/node_modules/tqtopicmap/config/logger.json must be modified as follows:
+We are almost done, though it might not be the case since we are updating the repo. Now, the file <base>/node_modules/tqtopicmap/config/logger.json must be modified as follows:
 * from: "filename": "../logs/development.log",
 * to: "filename": "./logs/development.log",
 
