@@ -8,10 +8,10 @@ Installation of TQPortal entails extra steps since the TQTopicMap code is not in
 In some directory, perform these tasks.
 
     git clone https://github.com/KnowledgeGarden/TQPortal.git
-    cd TQPortal/<br/>
-    npm update<br/>
-    cd node_modules<br/>
-    npm i KnowledgeGarden/TQTopicMap<br/>
+    cd TQPortal
+    npm update
+    cd node_modules
+    npm i KnowledgeGarden/TQTopicMap
 
 Now, the last line will fetch TQTopicMap from its GitHub repo and install it in TQPortal/node_modules.
 
